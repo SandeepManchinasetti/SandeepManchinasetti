@@ -1,119 +1,62 @@
 <div align="center">
 
-```
+```text
 ███████╗ █████╗ ███╗   ██╗██████╗ ██╗   ██╗
 ██╔════╝██╔══██╗████╗  ██║██╔══██╗╚██╗ ██╔╝
-███████╗███████║██╔██╗ ██║██║  ██║ ╚████╔╝ 
-╚════██║██╔══██║██║╚██╗██║██║  ██║  ╚██╔╝  
-███████║██║  ██║██║ ╚████║██████╔╝   ██║   
+███████╗███████║██╔██╗ ██║██║  ██║ ╚████╔╝
+╚════██║██╔══██║██║╚██╗██║██║  ██║  ╚██╔╝
+███████║██║  ██║██║ ╚████║██████╔╝   ██║
 ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝    ╚═╝
 ```
 
-### Hey there, I'm **Sandeep Manchinasetti** 👋
+# Hi, I'm Sandeep Manchinasetti 👋
 
-<!-- Dynamic Animated Typing Banner -->
-<a href="https://github.com/SandeepManchinasetti">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Full-Stack+Web+Developer;AI+%2F+ML+%26+Computer+Vision+Engineer;Cybersecurity+Practitioner;Building+intelligent+systems+at+scale;Creator+of+Nuroliq+AI+%F0%9F%A7%A0" alt="Typing SVG" />
-</a>
-
-<br />
+**Full-stack web development · Machine learning · Application security**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://sandeepmanchinasetti.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-manchinasetti-bab221353/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BDctBIKpmRu%2BLSYw2jvDhIw%3D%3D)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-manchinasetti-bab221353/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SandeepManchinasetti)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeepmanchinasetti007@gmail.com)
 
 </div>
 
----
+I'm a computer science student specializing in AI and machine learning at **Pydah College of Engineering** near Kakinada, India. As secretary of **Quantum Coders**, I help organize coding workshops and hackathons.
 
-## 👨‍💻 About Me
+I'm open to **software engineering internships** and **open-source collaborations**. [Get in touch](mailto:sandeepmanchinasetti007@gmail.com) or [explore my repositories](https://github.com/SandeepManchinasetti?tab=repositories).
 
-```python
-sandeep = {
-    "role": "Full-Stack Developer + AI/ML & Cybersecurity Engineer",
-    "focus": ["Deep Learning", "Computer Vision", "Scalable Web Systems"],
-    "goal": "Building AI-powered web applications that solve real-world problems",
-    "currently": "Exploring advanced deep learning architectures & production full-stack systems",
-    "fun_fact": "I created an AI system that classifies brain tumors from MRI scans 🧠"
-}
-```
+## Featured projects
 
----
+### [College 360](https://github.com/SandeepManchinasetti/college360) · 1st place at CODESTORM S2
 
-## 🛠️ Tech Stack
+Siva Teja and I built a campus portal for timetables, attendance, and course materials. I wrote the scheduler using graph coloring: classes that share a room or an instructor must get different time slots. [Read the hackathon case study](https://sandeepmanchinasetti.vercel.app/case-studies/hackathon-winning-project).
 
-<div align="center">
+### [Exoplanet Classifier](https://github.com/SandeepManchinasetti/Exoplanet_classifier)
 
-| Domain | Technologies & Tools |
+Can a dip in a star's brightness tell us whether a planet passed in front of it? I compared an XGBoost model trained on NASA's Kepler catalog with a neural network trained on the light curves alone. Some catalog fields already reflect NASA's verdict, so the second model gives a clearer test of what the signal itself reveals. [Compare the results](https://github.com/SandeepManchinasetti/Exoplanet_classifier#results).
+
+## More projects
+
+| Project | What it does |
 | :--- | :--- |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) |
-| **AI / ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) |
-| **Database & Tools** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) |
+| [RocketSim](https://github.com/SandeepManchinasetti/RocketSim) | Trains a reinforcement learning agent to steer a simulated lunar lander and touch down gently. |
+| [Telugu Bible](https://github.com/SandeepManchinasetti/thebible) | Lets readers search verses offline, listen in Telugu, and save highlights and notes. |
+| [PhishGuard](https://github.com/SandeepManchinasetti/phishing-detection-system-using-ml) | Checks URLs for signs of phishing through a Chrome extension and a Flask API. |
+| [Face Recognition Attendance](https://github.com/SandeepManchinasetti/FACE-RECOGNITION-SYSTEM-V2) | Matches webcam images to registered faces and exports attendance records to Excel. |
+| **Nuroliq AI** | Classifies brain tumors in MRI scans using transfer learning with EfficientNetB0. |
+| [Sign to Text](https://github.com/SandeepManchinasetti/SIGN-TO-TEXT-CONVERT) | Uses MediaPipe and OpenCV to recognize hand signs for the letters A, B, and L. |
+| [Farm Direct](https://github.com/SandeepManchinasetti/FARM-DIRECT-V2) | Connects farmers with buyers through a marketplace built with Next.js and TypeScript. |
+| [JARVIS](https://github.com/SandeepManchinasetti/JARVIS) | Listens for spoken commands and responds aloud using Python speech tools. |
 
-</div>
+For [30 Web Apps in 30 Days](https://github.com/SandeepManchinasetti/30DAYSCHALLENGE), I built projects ranging from a to-do list to a Kanban board and a sentiment analyzer. You can also browse the [source for my portfolio](https://github.com/SandeepManchinasetti/MYPORTFOLIO).
 
----
+## Tools I use
 
-## 🚀 Featured Projects
+- **Web:** JavaScript, TypeScript, React, Next.js, Node.js, Flask, FastAPI
+- **Machine learning and computer vision:** Python, PyTorch, TensorFlow, XGBoost, OpenCV, MediaPipe
+- **Databases and deployment:** PostgreSQL, MongoDB, SQLite, Docker, GitHub Actions
 
-| Project | Description | Stack | Links |
-|:---|:---|:---|:---:|
-| 🧠 **Nuroliq AI – Brain Tumor Classifier** | MRI classification model utilizing EfficientNetB0 transfer learning | `TensorFlow` `Flask` `OpenCV` | [View Repo ↗](https://github.com/SandeepManchinasetti) |
-| 👤 **Face Recognition Attendance System** | Automated attendance pipeline via real-time computer vision recognition | `Python` `OpenCV` | [View Repo ↗](https://github.com/SandeepManchinasetti) |
-| 🎓 **College 360** | Complete college management platform (attendance, schedules, event boards) | `Node.js` `MongoDB` `React` | [View Repo ↗](https://github.com/SandeepManchinasetti) |
-| 🌾 **Farm Direct** | Direct marketplace connecting agricultural farmers straight to consumers | `Node.js` `Express` `MongoDB` | [View Repo ↗](https://github.com/SandeepManchinasetti) |
-| 🤟 **Sign Language → Text Converter** | Real-time gesture recognition interface engineered for accessibility | `Deep Learning` `OpenCV` | [View Repo ↗](https://github.com/SandeepManchinasetti) |
-| 🤖 **Jarvis – Personal AI Assistant** | Voice-operated AI engine capable of system queries, actions & web search | `Python` `NLP` `SpeechRecognition` | [View Repo ↗](https://github.com/SandeepManchinasetti) |
-| 🛡️ **Phishing Link Detector + Extension** | Machine-learning powered real-time URL risk assessment Chrome extension | `Python` `ML` `Chrome APIs` | [View Repo ↗](https://github.com/SandeepManchinasetti) |
+## GitHub activity
 
----
+[![My GitHub contributions visualized as a 3D city](https://raw.githubusercontent.com/SandeepManchinasetti/SandeepManchinasetti/main/profile-3d-city.svg)](https://github.com/SandeepManchinasetti)
 
-## 📊 GitHub Analytics & Activity
-
-<div align="center">
-
-<!-- GitHub Stats & Top Languages side-by-side with cohesive TokyoNight theme -->
-<img src="https://github-readme-stats.vercel.app/api?username=SandeepManchinasetti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="155" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SandeepManchinasetti&layout=compact&theme=tokyonight&hide_border=true" height="155" alt="Top Languages" />
-
-<br /><br />
-
-<!-- Streak Stats -->
-<img src="https://streak-stats.demolab.com?user=SandeepManchinasetti&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br /><br />
-
-### 🏙️ 3D Contribution City
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-city.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-city.svg">
-  <img src="profile-3d-city.svg" alt="3D Isometric Contribution City" width="100%">
-</picture>
-
-</div>
-
----
-
-## 🔭 What I'm Working On
-
-- 🧠 Deepening expertise in **deep learning & computer vision architectures**
-- ⚡ Engineering production-grade **AI-integrated full-stack applications**
-- 🛡️ Exploring vulnerability research and **application security practices**
-- 🤝 Open to **internships, collaborative projects & open-source contributions**
-
----
-
-<div align="center">
-
-*"The best way to predict the future is to build it."*
-
-⭐ **If you find my work inspiring, feel free to explore and star a repository!** ⭐
-
-<br /><br />
-
-![Visitor Count](https://komarev.com/ghpvc/?username=SandeepManchinasetti&color=0f172a&style=flat-square&label=Profile+Views)
-
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=SandeepManchinasetti&color=0f172a&style=flat-square&label=Profile+Views)
