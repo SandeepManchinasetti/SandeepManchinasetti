@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="132" viewBox="0 0 420 132" fill="none" role="img" aria-label="College 360 — 1st Place at CODESTORM S2">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="132" viewBox="0 0 420 132" fill="none" role="img" aria-label="College 360 — Graph-Coloring Timetable Engine">
   <defs>
     <linearGradient id="c360-bg-dark" x1="0" y1="0" x2="420" y2="132" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B1120"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <radialGradient id="c360-glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 95) rotate(135) scale(130 90)">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16"/>
       <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
     </radialGradient>
@@ -23,8 +23,8 @@
   <!-- Top row -->
   <text x="22" y="30" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4">01 // FEATURED</text>
 
-  <rect x="224" y="15" width="176" height="22" rx="11" fill="#451A03" fill-opacity="0.55" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="312" y="29.5" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6">1ST PLACE · CODESTORM S2</text>
+  <rect x="234" y="15" width="166" height="22" rx="11" fill="#1E1B4B" fill-opacity="0.65" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="317" y="29.5" text-anchor="middle" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6">FULL-STACK · SCHEDULER</text>
 
   <!-- Title & subtitle -->
   <text x="22" y="80" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">College 360</text>

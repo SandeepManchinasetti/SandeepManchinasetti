@@ -35,7 +35,7 @@ I'm open to **software engineering internships** and **open-source collaboration
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-college360-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-college360-light.svg" />
-    <img alt="College 360 — 1st Place at CODESTORM S2" src="./assets/card-college360-dark.svg" width="100%" />
+    <img alt="College 360 — Graph-Coloring Timetable Engine" src="./assets/card-college360-dark.svg" width="100%" />
   </picture>
 </a>
 
@@ -43,7 +43,7 @@ Built with Siva Teja as a unified campus portal for timetables, attendance, and 
 
 `React` · `Node.js` · `MongoDB` · `Graph Coloring`
 
-**[View repository ↗](https://github.com/SandeepManchinasetti/college360)** · **[Read hackathon case study ↗](https://sandeepmanchinasetti.vercel.app/case-studies/hackathon-winning-project)**
+**[View repository ↗](https://github.com/SandeepManchinasetti/college360)** · **[Explore portfolio ↗](https://sandeepmanchinasetti.vercel.app)**
 
 </td>
 <td width="50%" valign="top">
